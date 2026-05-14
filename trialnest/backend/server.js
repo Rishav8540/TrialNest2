@@ -32,6 +32,7 @@ app.use('/api/orders',   require('./routes/orders'));
 app.use('/api/cart',     require('./routes/cart'));
 app.use('/api/notifs',   require('./routes/notifs'));
 app.use('/api/chat',     require('./routes/chat'));
+app.use('/api/chatbot',  require('./routes/chatbot'));
 
 // ─── Socket.io ───────────────────────────────────────────────────────────────
 const Message      = require('./models/Message');
